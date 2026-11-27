@@ -3,7 +3,7 @@
   const STRINGS = {
     en: {
       'meta.title': 'ShadeBar: notification center and controls for Windows 11',
-      'meta.description': 'ShadeBar brings a notification center, a control center and a dynamic island to the top of your Windows 11 screen. Light, private and free.',
+      'meta.description': 'ShadeBar brings a notification center, a control center and a notification island to the top of your Windows 11 screen. Light, private and free.',
       'meta.privacyTitle': 'Privacy policy · ShadeBar',
       'meta.changelogTitle': 'Changelog · ShadeBar',
       'nav.skip': 'Skip to content',
@@ -16,7 +16,7 @@
       'nav.home': 'Back to home',
       'hero.title1': 'Your notifications,',
       'hero.title2': 'always within reach.',
-      'hero.sub': 'A notification center, a control center and a dynamic island, right at the top of your screen and using very little RAM.',
+      'hero.sub': 'A notification center, a control center and a notification island, right at the top of your screen and using very little RAM.',
       'hero.meta': 'Free for Windows 11 · English and Spanish',
       'cta.storeSmall': 'Get it from',
       'demo.label': 'Interactive ShadeBar demo',
@@ -160,7 +160,7 @@
     },
     es: {
       'meta.title': 'ShadeBar: centro de notificaciones y controles para Windows 11',
-      'meta.description': 'ShadeBar lleva a lo alto de tu pantalla de Windows 11 un centro de notificaciones, un centro de controles y una isla dinámica. Ligera, privada y gratis.',
+      'meta.description': 'ShadeBar lleva a lo alto de tu pantalla de Windows 11 un centro de notificaciones, un centro de controles y una isla de notificaciones. Ligera, privada y gratis.',
       'meta.privacyTitle': 'Política de privacidad · ShadeBar',
       'meta.changelogTitle': 'Novedades · ShadeBar',
       'nav.skip': 'Ir al contenido',
@@ -173,7 +173,7 @@
       'nav.home': 'Volver al inicio',
       'hero.title1': 'Tus notificaciones,',
       'hero.title2': 'siempre a mano.',
-      'hero.sub': 'Un centro de notificaciones, un centro de controles y una isla dinámica, en lo alto de tu pantalla y con muy poco gasto de RAM.',
+      'hero.sub': 'Un centro de notificaciones, un centro de controles y una isla de notificaciones, en lo alto de tu pantalla y con muy poco gasto de RAM.',
       'hero.meta': 'Gratis para Windows 11 · Español e inglés',
       'cta.storeSmall': 'Consíguelo en',
       'demo.label': 'Demo interactiva de ShadeBar',
