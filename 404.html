@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShadeBar</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/assets/img/shadebar-icon.svg" type="image/svg+xml">
+  <style>
+    /* Página de error sencilla; enlaces absolutos porque puede servirse desde cualquier ruta */
+    html, body { height: 100%; margin: 0; background: #000; color: #f5f5f7; font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; }
+    main { display: grid; place-items: center; height: 100%; text-align: center; padding: 24px; box-sizing: border-box; }
+    img { width: 72px; height: 72px; }
+    h1 { margin: 24px 0 8px; font-size: 40px; letter-spacing: -0.03em; }
+    p { margin: 0 0 28px; color: #a1a1a6; }
+    a { display: inline-block; padding: 14px 24px; border-radius: 999px; background: #f5f5f7; color: #000; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <div>
+      <img src="/assets/img/shadebar-icon.svg" alt="">
+      <h1 id="t">Page not found</h1>
+      <p id="s">This page doesn't exist or has moved.</p>
+      <a href="/" id="b">Back to ShadeBar</a>
+    </div>
+  </main>
+  <script>
+    // Español si el navegador está en español o si el visitante lo eligió en la web
+    var l = localStorage.getItem('lang') || (navigator.language || '').slice(0, 2);
+    if (l === 'es') {
+      document.documentElement.lang = 'es';
+      document.getElementById('t').textContent = 'Página no encontrada';
+      document.getElementById('s').textContent = 'Esta página no existe o ha cambiado de sitio.';
+      document.getElementById('b').textContent = 'Volver a ShadeBar';
+    }
+  </script>
+</body>
+</html>

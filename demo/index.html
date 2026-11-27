@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>ShadeBar demo</title>
+    <!-- La interfaz real de ShadeBar con datos de ejemplo: mock.js sustituye al backend de Tauri. -->
+    <script src="mock.js"></script>
+    <script defer src="assets/app.js"></script>
+    <link rel="stylesheet" href="assets/app.css" />
+    <style>
+      html, body { background: transparent !important; overflow: hidden; }
+    </style>
+    <script>
+      // En la ventana de ajustes de la demo solo se enseñan Isla, Aspecto y Widgets.
+      if (new URLSearchParams(location.search).get('window') === 'settings') {
+        document.write('<style>html,body{background:#1c1c1e!important}.sidebar button.nav-item:not(:nth-of-type(3)):not(:nth-of-type(6)):not(:nth-of-type(14)){display:none!important}</style>');
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

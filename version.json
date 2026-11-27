@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "released": "2026-11-27",
+  "changelog": "https://shadebar.app/changelog#v1.0.0",
+  "store": "https://apps.microsoft.com/detail/9NKSG8WZF7Q5",
+  "download": "",
+  "notes": {
+    "en": "First stable version, now available on the Microsoft Store.",
+    "es": "Primera versión estable, ya disponible en la Microsoft Store."
+  }
+}

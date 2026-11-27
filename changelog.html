@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.changelogTitle">Changelog · ShadeBar</title>
+  <meta name="description" content="Everything new in each version of ShadeBar: new features, improvements and fixes.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://shadebar.app/changelog">
+  <link rel="icon" href="assets/img/shadebar-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/shadebar-icon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/i18n.js"></script>
+</head>
+<body>
+  <header class="nav is-scrolled" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="ShadeBar">
+        <img src="assets/img/shadebar-icon.svg" alt="" width="28" height="28">
+        <span>ShadeBar</span>
+      </a>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="es"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#c60b1e"/><rect y="4" width="24" height="8" fill="#ffc400"/></svg>ES</button>
+          <button type="button" data-lang="en"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><clipPath id="uk-c"><rect width="60" height="40"/></clipPath><g clip-path="url(#uk-c)"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0 0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="7"/></g></svg>EN</button>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="index.html" data-i18n="nav.home">Back to home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal changelog">
+    <article data-only="en" lang="en">
+      <h1>Changelog</h1>
+      <p class="updated">Everything new in each version of ShadeBar.</p>
+      <section class="release" id="v1.0.0-en">
+        <header class="release-head"><h2><a href="#v1.0.0">1.0.0</a> <span class="release-tag">Latest</span></h2><time datetime="2026-11-27">November 27, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>First stable version, now available on the Microsoft Store.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Improved</h3>
+        <ul>
+          <li>Start with Windows also works in the Store version, and if you turned it off in Windows, ShadeBar tells you where to turn it back on.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.7.0-en">
+        <header class="release-head"><h2><a href="#v0.7.0">0.7.0</a></h2><time datetime="2026-11-27">November 27, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>Silence mode: mute everything at once from settings, the island or the panel.</li>
+          <li>Alerts in the island now have quick buttons to snooze, pin, open the panel or silence.</li>
+          <li>Buttons under a notification to copy a code or open a link straight away.</li>
+          <li>Notification cards that expand with "see more" when the text is long.</li>
+          <li>Start with Windows.</li>
+          <li>Export and import all your settings to a file.</li>
+          <li>Per-profile keyboard shortcuts.</li>
+          <li>"Report a problem" in About, which opens an email with your app and Windows versions.</li>
+          <li>Choose which buttons appear (snooze, pin, silence, open, more and links).</li>
+          <li>Full-screen exceptions and more island options: padding, width, alert size and counter.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Improved</h3>
+        <ul>
+          <li>Uses less memory while the panel is closed.</li>
+          <li>Pinned notifications stay in sync between the island and the panel.</li>
+          <li>Replaced notifications (for example, edited messages) are kept in the history.</li>
+          <li>The "see more" arrow only appears when the text doesn't fit; you can also drag to enlarge the alert.</li>
+          <li>Quick tooltips across the whole app.</li>
+          <li>Close button and silence menu in the panel, with the title on its own row.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Fixed</h3>
+        <ul>
+          <li>Status icons no longer overlap the clock or the widgets.</li>
+          <li>The island's offset now works on the left and right edges.</li>
+          <li>The island no longer disappears randomly: full-screen detection only checks its own screen.</li>
+          <li>Removed a stray outline under the minimized island.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.6.0-en">
+        <header class="release-head"><h2><a href="#v0.6.0">0.6.0</a></h2><time datetime="2026-11-17">November 17, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>Contextual profiles: Do Not Disturb, Work, Gaming, Home and your own, with name and icon.</li>
+          <li>Profiles switch on by schedule, timer, presenting, full screen, open apps or Wi-Fi network, and decide which apps can notify you.</li>
+          <li>Urgent notifications by keyword, with a bigger alert, their own sound and a red mark.</li>
+          <li>Gmail: new emails as notifications and a Mail tab with search and sender photos.</li>
+          <li>AI activity: see in the island when your AI assistants finish a task or need you.</li>
+          <li>Grouped alerts in the island, with buttons to snooze, pin, open the panel or close.</li>
+          <li>Accessibility section: text size, high contrast, reduce motion and longer alerts.</li>
+          <li>Search in settings and a button to send a test notification.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Improved</h3>
+        <ul>
+          <li>History: restore all and clear all, and digests are saved to the history.</li>
+          <li>Custom values for every time option.</li>
+          <li>Option to use the notification's image as the card background.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Fixed</h3>
+        <ul>
+          <li>Pinned notifications are no longer removed when you open them.</li>
+          <li>The settings window scrolls properly on small screens.</li>
+          <li>The counter is centered in the small island.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.5.0-en">
+        <header class="release-head"><h2><a href="#v0.5.0">0.5.0</a></h2><time datetime="2026-11-17">November 17, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>Music player and calendar at the bottom of the panel.</li>
+          <li>Reminders with repeat options, shown in the island and marked in the calendar.</li>
+          <li>Island widgets: time, date, sound bars and weather (up to three).</li>
+          <li>Digest mode that shows a summary card at the times you choose.</li>
+          <li>Search and pinned notifications in the panel.</li>
+          <li>Your own sounds, reusable everywhere, with per-app sound and volume.</li>
+          <li>Configurable keyboard shortcut and desktop and Start menu shortcuts.</li>
+          <li>About section with the version.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Improved</h3>
+        <ul>
+          <li>Many more island options: colors, edge gap, offset and how long alerts stay.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Fixed</h3>
+        <ul>
+          <li>The "Recent" block no longer appears twice when reopening the panel.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.4.0-en">
+        <header class="release-head"><h2><a href="#v0.4.0">0.4.0</a></h2><time datetime="2026-11-16">November 16, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>Notification history saved on your PC (1, 7 or 30 days) with search and restore.</li>
+          <li>Snooze notifications, with your own date and time.</li>
+          <li>2FA codes detected with a copy button, and optional auto-copy.</li>
+          <li>Private mode: hides what your notifications say while you share your screen or present.</li>
+          <li>Do Not Disturb with timer and schedules.</li>
+          <li>Scheduled digest of less important notifications.</li>
+          <li>ShadeBar sounds: six built in, per app and your own files.</li>
+          <li>Glass effect and translucent island, with configurable corners.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Improved</h3>
+        <ul>
+          <li>Panel tabs as icons that grow when you hover them.</li>
+          <li>The settings window follows the theme and the material.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.3.0-en">
+        <header class="release-head"><h2><a href="#v0.3.0">0.3.0</a></h2><time datetime="2026-11-16">November 16, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>Control center: Wi-Fi, Bluetooth, airplane mode, volume, microphone, brightness, battery and energy saver.</li>
+          <li>Arrange the controls however you like by dragging them in Settings.</li>
+          <li>Light, dark or Windows theme, and seven panel materials.</li>
+          <li>15 positions for the island (5 per screen edge).</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Improved</h3>
+        <ul>
+          <li>The island itself grows into the panel when you open it.</li>
+          <li>Clearer notification counter.</li>
+          <li>Smoother animation when opening and closing groups.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Fixed</h3>
+        <ul>
+          <li>The settings window no longer opens blank from the panel.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.2.0-en">
+        <header class="release-head"><h2><a href="#v0.2.0">0.2.0</a></h2><time datetime="2026-11-15">November 15, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>Notifications tab: cards grouped by app, swipe to dismiss and clear all.</li>
+          <li>Click a notification to open the app that sent it.</li>
+          <li>Each app's icon on every notification.</li>
+          <li>Muted apps: listed, but they don't pop up in the island.</li>
+          <li>Panel blur, animation speed, width and height options.</li>
+          <li>New app icon.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Improved</h3>
+        <ul>
+          <li>The panel opens from the exact shape of the island.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Fixed</h3>
+        <ul>
+          <li>No more frame or title bar around the island.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.1.0-en">
+        <header class="release-head"><h2><a href="#v0.1.0">0.1.0</a></h2><time datetime="2026-11-14">November 14, 2026</time></header>
+        <h3 class="release-kind kind-new">New</h3>
+        <ul>
+          <li>First version: a notification and control center at the top of your Windows 11 screen.</li>
+          <li>Opens from the island, the top edge, Ctrl+Alt+N or the tray icon, with a spring animation.</li>
+          <li>Island with the time, a new-notifications dot and the count, in 9 positions.</li>
+          <li>Reads your real Windows notifications, with each app's icon.</li>
+          <li>Settings window, in English and Spanish.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article data-only="es" lang="es">
+      <h1>Novedades</h1>
+      <p class="updated">Todo lo nuevo de cada versión de ShadeBar.</p>
+      <section class="release" id="v1.0.0-es">
+        <header class="release-head"><h2><a href="#v1.0.0">1.0.0</a> <span class="release-tag">Última</span></h2><time datetime="2026-11-27">27 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Primera versión estable, ya disponible en la Microsoft Store.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Mejorado</h3>
+        <ul>
+          <li>Arrancar con Windows también funciona en la versión de la Store y, si lo desactivaste en Windows, ShadeBar te dice dónde volver a activarlo.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.7.0-es">
+        <header class="release-head"><h2><a href="#v0.7.0">0.7.0</a></h2><time datetime="2026-11-27">27 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Modo silencio: silencia todo de golpe desde los ajustes, la isla o el panel.</li>
+          <li>Los avisos de la isla traen botones rápidos para posponer, fijar, abrir el panel o silenciar.</li>
+          <li>Botones bajo la notificación para copiar un código o abrir un enlace al momento.</li>
+          <li>Tarjetas que se despliegan con "ver más" cuando el texto es largo.</li>
+          <li>Arrancar con Windows.</li>
+          <li>Exportar e importar todos tus ajustes a un archivo.</li>
+          <li>Atajos de teclado por perfil.</li>
+          <li>"Informar de un problema" en Acerca de, que abre un correo con tu versión de la app y de Windows.</li>
+          <li>Elige qué botones aparecen (posponer, fijar, silenciar, abrir, más y enlaces).</li>
+          <li>Excepciones de pantalla completa y más opciones de la isla: margen, ancho, tamaño del aviso y contador.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Mejorado</h3>
+        <ul>
+          <li>Gasta menos memoria mientras el panel está cerrado.</li>
+          <li>Las notificaciones fijadas se sincronizan entre la isla y el panel.</li>
+          <li>Las notificaciones sustituidas (por ejemplo, mensajes editados) se guardan en el historial.</li>
+          <li>La flecha de "ver más" solo sale cuando el texto no cabe; también puedes arrastrar para agrandar el aviso.</li>
+          <li>Descripciones rápidas al pasar el ratón en toda la app.</li>
+          <li>Botón de cerrar y menú de silencio en el panel, con el título en su propia fila.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Arreglado</h3>
+        <ul>
+          <li>Los iconos de estado ya no tapan la hora ni los widgets.</li>
+          <li>El desplazamiento de la isla ya funciona en los bordes izquierdo y derecho.</li>
+          <li>La isla ya no desaparece al azar: la pantalla completa solo se comprueba en su propio monitor.</li>
+          <li>Quitado un borde suelto bajo la isla minimizada.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.6.0-es">
+        <header class="release-head"><h2><a href="#v0.6.0">0.6.0</a></h2><time datetime="2026-11-17">17 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Perfiles contextuales: No molestar, Trabajo, Juego, Casa y los tuyos, con nombre e icono.</li>
+          <li>Los perfiles se activan por horario, temporizador, al presentar, a pantalla completa, con apps abiertas o por red Wi-Fi, y deciden qué apps pueden avisarte.</li>
+          <li>Notificaciones urgentes por palabras clave, con aviso más grande, sonido propio y marca roja.</li>
+          <li>Gmail: los correos nuevos como notificaciones y una pestaña Correo con búsqueda y fotos de quien escribe.</li>
+          <li>Actividad de IA: mira en la isla cuándo tus asistentes de IA terminan una tarea o te necesitan.</li>
+          <li>Avisos agrupados en la isla, con botones para posponer, fijar, abrir el panel o cerrar.</li>
+          <li>Sección de accesibilidad: tamaño de texto, alto contraste, menos movimiento y avisos más largos.</li>
+          <li>Buscador en los ajustes y botón para enviar una notificación de prueba.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Mejorado</h3>
+        <ul>
+          <li>Historial: restaurar todo y borrar todo, y los resúmenes se guardan en el historial.</li>
+          <li>Valores personalizados en todas las opciones de tiempo.</li>
+          <li>Opción de usar la imagen de la notificación como fondo de la tarjeta.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Arreglado</h3>
+        <ul>
+          <li>Las notificaciones fijadas ya no se borran al abrirlas.</li>
+          <li>La ventana de ajustes se desplaza bien en pantallas pequeñas.</li>
+          <li>El contador queda centrado en la isla pequeña.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.5.0-es">
+        <header class="release-head"><h2><a href="#v0.5.0">0.5.0</a></h2><time datetime="2026-11-17">17 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Reproductor de música y calendario al pie del panel.</li>
+          <li>Recordatorios con repetición, que salen en la isla y se marcan en el calendario.</li>
+          <li>Widgets en la isla: hora, fecha, barras de sonido y el tiempo (hasta tres).</li>
+          <li>Modo resumen que muestra una tarjeta con lo pendiente a las horas que elijas.</li>
+          <li>Buscador y notificaciones fijadas en el panel.</li>
+          <li>Sonidos propios reutilizables en todas partes, con sonido y volumen por app.</li>
+          <li>Atajo de teclado configurable y accesos directos en el escritorio y el menú Inicio.</li>
+          <li>Sección Acerca de con la versión.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Mejorado</h3>
+        <ul>
+          <li>Muchas más opciones de la isla: colores, separación del borde, desplazamiento y cuánto dura cada aviso.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Arreglado</h3>
+        <ul>
+          <li>El bloque "Recientes" ya no sale repetido al volver a abrir el panel.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.4.0-es">
+        <header class="release-head"><h2><a href="#v0.4.0">0.4.0</a></h2><time datetime="2026-11-16">16 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Historial de notificaciones guardado en tu PC (1, 7 o 30 días) con búsqueda y restaurar.</li>
+          <li>Posponer notificaciones, también a la fecha y hora que quieras.</li>
+          <li>Detección de códigos 2FA con botón de copiar y copia automática opcional.</li>
+          <li>Modo privado: oculta lo que dicen tus notificaciones mientras compartes pantalla o presentas.</li>
+          <li>No molestar con temporizador y horarios.</li>
+          <li>Resumen programado de las notificaciones menos importantes.</li>
+          <li>Sonidos de ShadeBar: seis incluidos, por app y tus propios archivos.</li>
+          <li>Efecto cristal e isla translúcida, con esquinas configurables.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Mejorado</h3>
+        <ul>
+          <li>Pestañas del panel como iconos que crecen al pasar el ratón.</li>
+          <li>La ventana de ajustes sigue el tema y el material.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.3.0-es">
+        <header class="release-head"><h2><a href="#v0.3.0">0.3.0</a></h2><time datetime="2026-11-16">16 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Centro de controles: Wi-Fi, Bluetooth, modo avión, volumen, micrófono, brillo, batería y ahorro de energía.</li>
+          <li>Ordena los controles como quieras arrastrándolos en los ajustes.</li>
+          <li>Tema claro, oscuro o el de Windows, y siete materiales para el panel.</li>
+          <li>15 posiciones para la isla (5 por borde de la pantalla).</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Mejorado</h3>
+        <ul>
+          <li>La propia isla crece hasta convertirse en el panel al abrirlo.</li>
+          <li>Contador de notificaciones más claro.</li>
+          <li>Animación más suave al abrir y cerrar grupos.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Arreglado</h3>
+        <ul>
+          <li>La ventana de ajustes ya no se abre en blanco desde el panel.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.2.0-es">
+        <header class="release-head"><h2><a href="#v0.2.0">0.2.0</a></h2><time datetime="2026-11-15">15 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Pestaña de notificaciones: tarjetas agrupadas por app, desliza para descartar y borrar todo.</li>
+          <li>Pulsa una notificación para abrir la app que la envió.</li>
+          <li>El icono de cada app en todas las notificaciones.</li>
+          <li>Apps silenciadas: salen en la lista, pero no saltan en la isla.</li>
+          <li>Opciones de desenfoque del panel, velocidad de animación, ancho y alto.</li>
+          <li>Nuevo icono de la app.</li>
+        </ul>
+        <h3 class="release-kind kind-improved">Mejorado</h3>
+        <ul>
+          <li>El panel se abre desde la forma exacta de la isla.</li>
+        </ul>
+        <h3 class="release-kind kind-fixed">Arreglado</h3>
+        <ul>
+          <li>Ya no sale un marco ni barra de título alrededor de la isla.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.1.0-es">
+        <header class="release-head"><h2><a href="#v0.1.0">0.1.0</a></h2><time datetime="2026-11-14">14 de noviembre de 2026</time></header>
+        <h3 class="release-kind kind-new">Nuevo</h3>
+        <ul>
+          <li>Primera versión: un centro de notificaciones y de controles en lo alto de tu pantalla de Windows 11.</li>
+          <li>Se abre desde la isla, el borde superior, Ctrl+Alt+N o el icono de la bandeja, con animación de muelle.</li>
+          <li>Isla con la hora, un punto de notificaciones nuevas y el contador, en 9 posiciones.</li>
+          <li>Lee tus notificaciones reales de Windows, con el icono de cada app.</li>
+          <li>Ventana de ajustes, en español e inglés.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="brand" href="index.html" aria-label="ShadeBar">
+        <img src="assets/img/shadebar-icon.svg" alt="" width="22" height="22">
+        <span>ShadeBar</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a>
+        <a href="changelog.html" data-i18n="footer.changelog" aria-current="page">Changelog</a>
+        <a href="index.html#features" data-i18n="nav.features">Features</a>
+        <a href="index.html#light" data-i18n="nav.light">Lightweight</a>
+        <a href="index.html#download" data-i18n="nav.get">Get ShadeBar</a>
+        <a href="index.html#faq" data-i18n="nav.faq">Questions</a>
+        <a href="index.html#donate" data-i18n="nav.donate">Donate</a>
+        <a href="index.html#contact" data-i18n="footer.contact">Contact</a>
+      </nav>
+      <p class="footer-note" data-i18n="footer.note">ShadeBar is not affiliated with Microsoft.</p>
+    </div>
+  </footer>
+
+  <script>
+    // #v0.7.0 lleva a esa versión en el idioma visible
+    (function () {
+      function go() {
+        var m = /^#v([\d.]+)$/.exec(location.hash);
+        if (!m) return;
+        var el = document.getElementById('v' + m[1] + '-' + document.documentElement.lang);
+        if (el) el.scrollIntoView();
+      }
+      window.addEventListener('hashchange', go);
+      document.addEventListener('langchange', go);
+      go();
+    })();
+  </script>
+</body>
+</html>

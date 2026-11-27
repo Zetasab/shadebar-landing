@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">ShadeBar: notification center and controls for Windows 11</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="ShadeBar brings a notification center, a control center and a dynamic island to the top of your Windows 11 screen. Light, private and free.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="ShadeBar">
+  <meta property="og:description" content="Notification center, control center and dynamic island for Windows 11.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shadebar.app/">
+  <meta property="og:image" content="https://shadebar.app/assets/img/shadebar-icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://shadebar.app/">
+  <link rel="icon" href="assets/img/shadebar-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/shadebar-icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/shadebar-icon-256.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/i18n.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="ShadeBar">
+        <img src="assets/img/shadebar-icon.svg" alt="" width="28" height="28">
+        <span>ShadeBar</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#light" data-i18n="nav.light">Lightweight</a>
+        <a href="#faq" data-i18n="nav.faq">Questions</a>
+        <a href="#donate" data-i18n="nav.donate">Donate</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="es"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#c60b1e"/><rect y="4" width="24" height="8" fill="#ffc400"/></svg>ES</button>
+          <button type="button" data-lang="en"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><clipPath id="uk-c"><rect width="60" height="40"/></clipPath><g clip-path="url(#uk-c)"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0 0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="7"/></g></svg>EN</button>
+        </div>
+        <a class="btn btn-light btn-sm" href="#download" data-i18n="nav.get">Get ShadeBar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Cabecera -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="bg-cards"></div>
+      </div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 class="hero-title reveal">
+          <span class="dim" data-i18n="hero.title1">Your notifications,</span>
+          <span data-i18n="hero.title2">always within reach.</span>
+        </h1>
+        <p class="hero-sub reveal" data-i18n="hero.sub">A notification center, a control center and a dynamic island, right at the top of your screen and using very little RAM.</p>
+        <div class="hero-cta reveal">
+          <a class="store-btn" href="https://apps.microsoft.com/detail/9NKSG8WZF7Q5" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f25022" d="M2 2h9.5v9.5H2z"/><path fill="#7fba00" d="M12.5 2H22v9.5h-9.5z"/><path fill="#00a4ef" d="M2 12.5h9.5V22H2z"/><path fill="#ffb900" d="M12.5 12.5H22V22h-9.5z"/></svg>
+            <span class="store-text"><small data-i18n="cta.storeSmall">Get it from</small><strong>Microsoft Store</strong></span>
+          </a>
+        </div>
+        <p class="hero-meta reveal" data-i18n="hero.meta">Free for Windows 11 · English and Spanish</p>
+      </div>
+
+      <!-- Demo: la interfaz real de la app sobre un escritorio de ejemplo -->
+      <div class="demo reveal">
+        <!-- La demo dentro de la tapa de un portátil: marco, bisel negro y cámara -->
+        <div class="demo-lid">
+          <div class="demo-bezel">
+            <span class="demo-cam" aria-hidden="true"></span>
+            <div class="demo-screen" id="demo-screen">
+              <div class="demo-wallpaper" aria-hidden="true"></div>
+              <div class="demo-frame-wrap" id="demo-wrap">
+                <div class="demo-blur" aria-hidden="true"></div>
+                <iframe class="demo-frame" id="demo-frame" title="ShadeBar demo" data-i18n-attr="title:demo.label" tabindex="0"></iframe>
+              </div>
+              <!-- Entrada: el icono aparece, retrocede y se convierte en la isla mientras se descubre la pantalla -->
+              <div class="demo-intro" id="demo-intro" aria-hidden="true" hidden>
+                <div class="demo-intro-shade"></div>
+                <div class="demo-intro-glow"></div>
+                <div class="demo-intro-mark"><img src="assets/img/shadebar-icon.svg" alt=""></div>
+              </div>
+              <div class="demo-settings" id="demo-settings" hidden>
+                <div class="demo-window" id="demo-window">
+                  <div class="demo-window-bar">
+                    <span><img src="assets/img/shadebar-icon-32.png" alt="" width="16" height="16"><span data-i18n="demo.settingsTitle">ShadeBar settings</span></span>
+                    <button type="button" class="demo-window-close" id="demo-settings-close" data-i18n-attr="aria-label:demo.closeSettings" aria-label="Close settings">
+                      <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M1 1l10 10M11 1 1 11" stroke="currentColor" stroke-width="1.3"/></svg>
+                    </button>
+                  </div>
+                  <iframe class="demo-settings-frame" id="settings-frame" title="ShadeBar settings" data-i18n-attr="title:demo.settingsTitle"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="demo-hint" data-i18n="demo.hint">This is the real app with sample data. Click the island to open the panel, switch sections with the icons at the top, and open the settings with the gear.</p>
+        <div class="demo-tests">
+          <p data-i18n="demo.testsTitle">Send a test notification</p>
+          <div class="demo-test-buttons">
+            <button type="button" data-test="whatsapp"><i style="--c:#25d366"></i>WhatsApp</button>
+            <button type="button" data-test="mail"><i style="--c:#0a64d6"></i><span data-i18n="demo.tMail">Email</span></button>
+            <button type="button" data-test="teams"><i style="--c:#5b5fc7"></i>Teams</button>
+            <button type="button" data-test="code"><i style="--c:#0a84ff"></i><span data-i18n="demo.tCode">2FA code</span></button>
+            <button type="button" data-test="link"><i style="--c:#ff375f"></i><span data-i18n="demo.tLink">TikTok link</span></button>
+            <button type="button" data-test="long"><i style="--c:#64d2ff"></i><span data-i18n="demo.tLong">Long message</span></button>
+            <button type="button" data-test="reminder"><i style="--c:#ff9f0a"></i><span data-i18n="demo.tReminder">Reminder</span></button>
+            <button type="button" data-test="digest"><i style="--c:#ffd60a"></i><span data-i18n="demo.tDigest">Scheduled summary</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="fg-cards" aria-hidden="true"></div>
+    </section>
+
+    <!-- Funciones -->
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="features.eyebrow">Features</p>
+        <h2 data-i18n="features.title">Everything at the top of your screen.</h2>
+        <p data-i18n="features.sub">Move the pointer to the top edge, press Ctrl+Alt+N (or any shortcut you like) or click the island. Your notifications and controls are one move away.</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile tile-lg reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#ff9f0a"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg></div>
+            <h3 data-i18n="f.notif.t">All your notifications, in order</h3>
+          </div>
+          <p data-i18n="f.notif.d">Cards grouped by app, each with its own icon. Swipe to dismiss, clear a whole app or everything at once, and click a card to open the app that sent it.</p>
+          <!-- Grupo de notificaciones: se abre y se cierra al pulsarlo, como en la app -->
+          <div class="nstack">
+            <div class="nstack-bar">
+              <span data-i18n="mock.msgApp">Messages</span>
+              <button type="button" class="nstack-less" data-i18n="stack.less" tabindex="-1">Show less</button>
+            </div>
+            <button type="button" class="nstack-cards" aria-expanded="false" aria-label="Messages" data-i18n-attr="aria-label:stack.label">
+              <span class="ncard"><span class="mini-ic" style="background:#30d158">M</span><span><b>Laura</b><i data-i18n="mock.msgText">Dinner at 9? I'll book the table.</i><small class="nstack-more" data-i18n="stack.more">2 more notifications</small></span><em data-i18n="stack.now">now</em></span>
+              <span class="ncard"><span class="mini-ic" style="background:#30d158">M</span><span><b>Laura</b><i data-i18n="mock.msgText2">I'll bring the wine.</i></span><em>2 min</em></span>
+              <span class="ncard"><span class="mini-ic" style="background:#30d158">M</span><span><b>Laura</b><i data-i18n="mock.msgText3">Sending you the address.</i></span><em>5 min</em></span>
+            </button>
+          </div>
+        </article>
+
+        <article class="tile tile-lg reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#0a84ff"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 6h10v3H4zm12 0h4v3h-4zM4 11h4v3H4zm6 0h10v3H10zM4 16h10v3H4zm12 0h4v3h-4z"/></svg></div>
+            <h3 data-i18n="f.controls.t">Control center</h3>
+          </div>
+          <p data-i18n="f.controls.d">Wi-Fi, Bluetooth, airplane mode, volume, microphone, brightness, energy saver and the music that's playing, with your own shortcuts. Reorder them however you like.</p>
+          <!-- Cuatro controles como en la app; se pueden pulsar -->
+          <div class="cc-group cc-row">
+            <button type="button" class="cc-round" aria-pressed="true" aria-label="Wi-Fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg></button>
+            <button type="button" class="cc-round" aria-pressed="true" aria-label="Bluetooth"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.71 7.71L12 2h-1v7.59L6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 11 14.41V22h1l5.71-5.71-4.3-4.29 4.3-4.29zM13 5.83l1.88 1.88L13 9.59V5.83zm1.88 10.46L13 18.17v-3.76l1.88 1.88z"/></svg></button>
+            <button type="button" class="cc-round" aria-pressed="false" aria-label="Airplane mode" data-i18n-attr="aria-label:cc.air"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></button>
+            <button type="button" class="cc-round cc-sound" aria-pressed="true" aria-label="Sound" data-i18n-attr="aria-label:cc.sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="cc-on-icon" fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/><path class="cc-off-icon" fill="currentColor" d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.8 8.8 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg></button>
+          </div>
+        </article>
+
+        <article class="tile tile-island reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#2c2c2e"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="6" rx="3" fill="currentColor"/></svg></div>
+            <h3 data-i18n="f.island.t">Notification island</h3>
+          </div>
+          <p data-i18n="f.island.d">A small island at the top of your screen shows new notifications, the time and your widgets. Place it in 9 positions and keep it visible, minimized or hidden.</p>
+          <!-- Pantalla en miniatura con la isla: cada pocos segundos llega una notificación -->
+          <div class="mini-lid" aria-hidden="true">
+            <div class="mini-bezel">
+              <div class="mini-screen">
+                <div class="mini-isl">
+                  <span class="mini-isl-compact"><i class="dot"></i><b>15:34</b><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg></span>
+                  <span class="mini-isl-alert"><span class="mini-ic" style="background:#30d158">M</span><span><b>Laura</b><i data-i18n="mock.msgText">Dinner at 9? I'll book the table.</i></span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#bf5af2"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l4 4 4-4H6a7 7 0 1 1 2.05 4.95l-1.42 1.42A9 9 0 1 0 13 3Zm-1 5v5l4.25 2.52.77-1.28-3.52-2.09V8H12Z"/></svg></div>
+            <h3 data-i18n="f.history.t">History</h3>
+          </div>
+          <p data-i18n="f.history.d">Dismissed something by mistake? Search past notifications and bring them back.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#64d2ff"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7Z"/></svg></div>
+            <h3 data-i18n="f.snooze.t">Snooze</h3>
+          </div>
+          <p data-i18n="f.snooze.d">Postpone a notification and get it back when it suits you.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#30d158"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg></div>
+            <h3 data-i18n="f.codes.t">One-click 2FA codes</h3>
+          </div>
+          <p data-i18n="f.codes.d">Verification codes are detected and copied in one click.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#00c7be"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0ZM8.8 19.3a4.5 4.5 0 0 1-3.2-7.7l2.1-2.1a1 1 0 1 1 1.4 1.4L7 13a2.5 2.5 0 0 0 3.5 3.5l2.1-2.1a1 1 0 1 1 1.4 1.4l-2.1 2.1a4.5 4.5 0 0 1-3.1 1.4Zm7.5-4.4a1 1 0 0 1-.7-1.7l2.1-2.1A2.5 2.5 0 0 0 14.2 7.6l-2.1 2.1a1 1 0 1 1-1.4-1.4l2.1-2.1a4.5 4.5 0 0 1 6.4 6.4l-2.1 2.1a1 1 0 0 1-.8.2Z"/></svg></div>
+            <h3 data-i18n="f.links.t">Links, ready to open</h3>
+          </div>
+          <p data-i18n="f.links.d">When a notification includes a link, a button appears to open it right away, no need to hunt for it in the text.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#a2845e"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16.5 13a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Z"/></svg></div>
+            <h3 data-i18n="f.widgets.t">Widgets</h3>
+          </div>
+          <p data-i18n="f.widgets.d">Put the time, the weather, your battery or the music in the island and keep them always in view.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#ff453a"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4.5C7 4.5 2.7 7.6 1 12c.6 1.5 1.5 2.8 2.6 3.9L2 17.5l1.4 1.4 17-17L19 .5l-3.1 3.1A11 11 0 0 0 12 4.5Zm-5 7.5a5 5 0 0 1 7.3-4.4l-1.6 1.6A3 3 0 0 0 9.2 12.7l-1.6 1.6A5 5 0 0 1 7 12Zm14.9 0a11.8 11.8 0 0 0-3.5-4.7l-2.5 2.5a5 5 0 0 1-6.6 6.6l-1.8 1.8a11 11 0 0 0 14.4-6.2Z"/></svg></div>
+            <h3 data-i18n="f.private.t">Private mode</h3>
+          </div>
+          <p data-i18n="f.private.d">Automatically hides what your notifications say while you share your screen or present.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#5e5ce6"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36A5.39 5.39 0 0 1 12.36 3.1 9.6 9.6 0 0 0 12 3Z"/></svg></div>
+            <h3 data-i18n="f.profiles.t">Profiles and Do Not Disturb</h3>
+          </div>
+          <p data-i18n="f.profiles.d">Work, gaming or sleep: profiles switch by schedule, app or Wi-Fi network, and decide which apps can still get through.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#ff375f"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6Z"/></svg></div>
+            <h3 data-i18n="f.media.t">Music and media</h3>
+          </div>
+          <p data-i18n="f.media.d">See the artwork and play, pause or skip whatever is playing, from any app.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#ff9f0a"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 16H5V9h14v11ZM7 11h5v5H7z"/></svg></div>
+            <h3 data-i18n="f.calendar.t">Calendar and reminders</h3>
+          </div>
+          <p data-i18n="f.calendar.d">Your upcoming events and quick reminders, right in the island.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#ea4335"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></div>
+            <h3><a class="tile-link" href="#faq-mail" data-i18n="f.mail.t">Mail</a></h3>
+          </div>
+          <p data-i18n="f.mail.d">New Gmail messages with the sender's photo, without opening your browser.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#ffd60a"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v2H4zm0 6h16v2H4zm0 6h10v2H4z"/></svg></div>
+            <h3 data-i18n="f.digest.t">Daily summary</h3>
+          </div>
+          <p data-i18n="f.digest.d">Quiet notifications wait and arrive together in a summary at the times you choose.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#d0a8ff"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.9 5.4 4.6 9.1 10 10-5.4.9-9.1 4.6-10 10-.9-5.4-4.6-9.1-10-10 5.4-.9 9.1-4.6 10-10Z"/></svg></div>
+            <h3 data-i18n="f.ai.t">AI activity</h3>
+          </div>
+          <p data-i18n="f.ai.d">See when your AI assistants finish a task or need you, right from the island.</p>
+        </article>
+
+        <article class="tile tile-wide reveal">
+          <div class="tile-head">
+            <div class="tile-icon" style="--c:#636366"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01a1.5 1.5 0 0 1 1.12-2.49H16a5 5 0 0 0 5-5c0-4.42-4.03-8-9-8Zm-5.5 9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg></div>
+            <h3 data-i18n="f.custom.t">Make it yours</h3>
+          </div>
+          <p data-i18n="f.custom.d">Glass effect, light or dark theme, blur, size, sounds, muted apps, urgent apps, keyboard shortcuts and the order of every control.</p>
+          <!-- Elige un aspecto y la tarjeta de ejemplo cambia -->
+          <div class="looks">
+            <div class="looks-options" role="radiogroup" aria-label="Appearance" data-i18n-attr="aria-label:look.label">
+              <button type="button" role="radio" aria-checked="true" data-look="dark"><span class="swatch"></span><span data-i18n="look.dark">Dark</span></button>
+              <button type="button" role="radio" aria-checked="false" data-look="light"><span class="swatch"></span><span data-i18n="look.light">Light</span></button>
+              <button type="button" role="radio" aria-checked="false" data-look="glass"><span class="swatch"></span><span data-i18n="look.glass">Glass</span></button>
+              <button type="button" role="radio" aria-checked="false" data-look="acrylic"><span class="swatch"></span><span data-i18n="look.acrylic">Acrylic</span></button>
+            </div>
+            <div class="looks-preview" data-look="dark" aria-hidden="true">
+              <div class="looks-card">
+                <span class="mini-ic" style="background:#0a64d6">✉</span>
+                <span><b data-i18n="mock.mailTitle">Your order has shipped</b><i data-i18n="mock.mailText">It will arrive on Monday between 9:00 and 14:00.</i></span>
+                <em data-i18n="stack.now">now</em>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ligera -->
+    <section class="section light" id="light">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="light.eyebrow">Lightweight</p>
+        <h2 data-i18n="light.title">Light enough to forget it's there.</h2>
+        <p data-i18n="light.sub">It waits quietly in the background, without getting in your way, until you need it.</p>
+      </div>
+      <div class="light-grid">
+        <!-- Simulación del Administrador de tareas de Windows; los valores se mueven con main.js -->
+        <figure class="taskmgr reveal" aria-label="Task Manager" data-i18n-attr="aria-label:tm.aria">
+          <div class="tm-bar">
+            <span class="tm-logo" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span data-i18n="tm.title">Task Manager</span>
+            <span class="tm-search" data-i18n="tm.search">Type a name to search</span>
+            <span class="tm-win" aria-hidden="true"><i>&#8211;</i><i>&#9633;</i><i>&#10005;</i></span>
+          </div>
+          <div class="tm-body">
+            <nav class="tm-rail" aria-hidden="true">
+              <i class="is-on"></i><i></i><i></i><i></i><i></i>
+            </nav>
+            <div class="tm-main">
+              <h4 data-i18n="tm.processes">Processes</h4>
+              <table class="tm-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="tm.name">Name</th>
+                    <th><b id="tm-cpu-total">6%</b><span data-i18n="tm.cpu">CPU</span></th>
+                    <th><b id="tm-mem-total">41%</b><span data-i18n="tm.mem">Memory</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="tm-group"><td colspan="3" data-i18n="tm.apps">Apps (5)</td></tr>
+                  <tr data-cpu="3.4" data-mem="1240"><td><span class="tm-ico" style="--c:#0a84ff"></span><span data-i18n="tm.browser">Web browser</span></td><td></td><td></td></tr>
+                  <tr data-cpu="1.1" data-mem="612"><td><span class="tm-ico" style="--c:#30d158"></span><span data-i18n="tm.editor">Code editor</span></td><td></td><td></td></tr>
+                  <tr data-cpu="0.8" data-mem="415"><td><span class="tm-ico" style="--c:#bf5af2"></span><span data-i18n="tm.chat">Team chat</span></td><td></td><td></td></tr>
+                  <tr data-cpu="0.5" data-mem="186"><td><span class="tm-ico" style="--c:#ff375f"></span><span data-i18n="tm.music">Music</span></td><td></td><td></td></tr>
+                  <tr class="tm-me" data-cpu="0" data-mem="74" data-idle><td><img class="tm-ico" src="assets/img/shadebar-icon.svg" alt=""><span>ShadeBar</span></td><td></td><td></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <figcaption data-i18n="tm.note">Illustration. Actual usage depends on your PC and settings.</figcaption>
+        </figure>
+      <div class="stats">
+        <div class="stat reveal">
+          <strong><span class="count" data-to="100">100</span><small>MB</small></strong>
+          <span data-i18n="light.ram">Under 100 MB of RAM at rest</span>
+        </div>
+        <div class="stat reveal">
+          <strong>≈0<small>%</small></strong>
+          <span data-i18n="light.cpu">CPU at rest: it only wakes up when something happens</span>
+        </div>
+        <div class="stat reveal">
+          <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 6H3a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1Zm-1 10H4V8h16v8ZM6 15h2v-2H6v2Z"/></svg></strong>
+          <span data-i18n="light.games">Steps aside when a game or app goes full screen</span>
+        </div>
+        <div class="stat reveal">
+          <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4Z"/></svg></strong>
+          <span data-i18n="light.private">No account, no ads, no tracking</span>
+        </div>
+      </div>
+      </div>
+      <!-- Hecha en Rust -->
+      <div class="rust reveal">
+        <h3 data-i18n="rust.title">Built in Rust.</h3>
+        <div>
+          <p data-i18n="rust.sub">ShadeBar is written in Rust with Tauri, not a whole browser bundled inside. It starts fast, uses very little RAM and runs entirely on your PC: nothing leaves it.</p>
+          <ul class="rust-tags">
+            <li data-i18n="rust.t1">Native code</li>
+            <li data-i18n="rust.t2">No servers</li>
+            <li data-i18n="rust.t3">Works offline</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Descarga -->
+    <section class="section download" id="download">
+      <div class="download-card reveal">
+        <img class="download-icon" src="assets/img/shadebar-icon-256.png" alt="" width="112" height="112">
+        <h2 data-i18n="download.title">Get ShadeBar</h2>
+        <p data-i18n="download.sub">Free, with every feature.</p>
+        <div class="hero-cta">
+          <a class="store-btn" href="https://apps.microsoft.com/detail/9NKSG8WZF7Q5" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f25022" d="M2 2h9.5v9.5H2z"/><path fill="#7fba00" d="M12.5 2H22v9.5h-9.5z"/><path fill="#00a4ef" d="M2 12.5h9.5V22H2z"/><path fill="#ffb900" d="M12.5 12.5H22V22h-9.5z"/></svg>
+            <span class="store-text"><small data-i18n="cta.storeSmall">Get it from</small><strong>Microsoft Store</strong></span>
+          </a>
+          <a class="donate-btn" href="#donate">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4h2c.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21Z"/></svg>
+            <span class="store-text"><small data-i18n="download.donateSmall">Like ShadeBar?</small><strong data-i18n="download.donate">Help me out</strong></span>
+          </a>
+          <a class="btn btn-ghost" id="exe-link" href="#" data-i18n="download.exe">Download the .exe</a>
+        </div>
+        <p class="download-meta" data-i18n="download.meta">Windows 11 · 64-bit</p>
+        <a class="changelog-btn" href="changelog.html">
+          <span class="changelog-ver" id="site-version">v1.0.0</span>
+          <span data-i18n="download.changelog">What's new</span>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Preguntas -->
+    <section class="section" id="faq">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="faq.eyebrow">Questions</p>
+        <h2 data-i18n="faq.title">Frequently asked questions</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary data-i18n="faq.q1">Is ShadeBar free?</summary><p data-i18n="faq.a1">Yes. Every feature is free.</p></details>
+        <details><summary data-i18n="faq.q2">Which Windows versions does it work on?</summary><p data-i18n="faq.a2">Windows 11, 64-bit.</p></details>
+        <details><summary data-i18n="faq.q3">Why does it ask for access to my notifications?</summary><p data-i18n="faq.a3">Windows only lets an app read notifications if you allow it. ShadeBar needs that permission to show them in the panel. You can turn it off any time in Windows Settings > Privacy & security > Notifications.</p></details>
+        <details><summary data-i18n="faq.q4">Do my notifications leave my PC?</summary><p data-i18n="faq.a4">No. Everything is processed and stored on your computer. ShadeBar has no servers, accounts or analytics.</p></details>
+        <details><summary data-i18n="faq.q5">Can I click the buttons inside a notification?</summary><p data-i18n="faq.a5">Not yet: Windows doesn't let other apps press those buttons. Clicking a card opens the app that sent it, and codes and links have their own buttons.</p></details>
+        <details><summary data-i18n="faq.q6">Does it get in the way when I play?</summary><p data-i18n="faq.a6">No. When a game or any app is full screen, the top edge does nothing. You can still open the panel with Ctrl+Alt+N or any shortcut you like.</p></details>
+        <details id="faq-mail"><summary data-i18n="faq.mailQ">How do I connect my Gmail?</summary><div class="faq-a" data-i18n-html="faq.mailA"></div></details>
+        <details><summary data-i18n="faq.q7">How do I uninstall it?</summary><p data-i18n="faq.a7">Like any other app: Windows Settings > Apps > Installed apps > ShadeBar > Uninstall.</p></details>
+      </div>
+    </section>
+
+    <!-- Donar y contacto -->
+    <section class="section duo">
+      <article class="duo-card reveal" id="donate">
+        <div class="tile-icon" style="--c:#ff375f"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.35 10.55 20C5.4 15.36 2 12.28 2 8.5A5.42 5.42 0 0 1 7.5 3 6 6 0 0 1 12 5.09 6 6 0 0 1 16.5 3 5.42 5.42 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35Z"/></svg></div>
+        <h2 data-i18n="donate.title">Support ShadeBar</h2>
+        <p data-i18n="donate.sub">ShadeBar is made by one person in their free time. If it makes your day a little easier, a donation helps keep it growing.</p>
+        <a class="coffee-btn" id="donate-link" href="#">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path class="steam" d="M11 9c-1.5-1.6 1.5-3 0-5" />
+            <path class="steam" d="M16 9c-1.5-1.6 1.5-3 0-5" />
+            <path class="cup" fill="currentColor" d="M5 12h19v7a8 8 0 0 1-8 8h-3a8 8 0 0 1-8-8v-7Zm19 2h1.5a4 4 0 0 1 0 8H23.6a10 10 0 0 0 .4-2h1.5a2 2 0 0 0 0-4H24v-2Z"/>
+            <path class="heart" fill="#fff" d="M14.5 23.2s-4-2.4-4-5a2.1 2.1 0 0 1 4-.9 2.1 2.1 0 0 1 4 .9c0 2.6-4 5-4 5Z"/>
+          </svg>
+          <span class="store-text"><small>Ko-fi</small><strong data-i18n="donate.button">Buy me a coffee</strong></span>
+        </a>
+      </article>
+      <article class="duo-card reveal" id="contact">
+        <div class="tile-icon" style="--c:#0a84ff"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></div>
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.sub">Found a bug, have an idea or a question? Write to us and we'll get back to you.</p>
+        <div class="contact-row">
+          <a class="mail-btn" href="mailto:shadebar.app@outlook.com">
+            <span class="mail-ico" aria-hidden="true">
+              <svg viewBox="0 0 28 24"><path class="mail-open" d="M2 9.5 14 1l12 8.5Z"/><rect class="mail-letter" x="6" y="9" width="16" height="12" rx="1.5"/><path class="mail-lines" d="M9.5 12.5h9M9.5 15.5h6"/><rect class="mail-body" x="2" y="8" width="24" height="15" rx="2.5"/><path class="mail-flap" d="M3 9 14 17 25 9"/></svg>
+            </span>
+            <span>shadebar.app@outlook.com</span>
+          </a>
+          <button type="button" class="copy-btn" id="copy-mail"><span data-i18n="contact.copy">Copy</span></button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="brand" href="#top" aria-label="ShadeBar">
+        <img src="assets/img/shadebar-icon.svg" alt="" width="22" height="22">
+        <span>ShadeBar</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a>
+        <a href="changelog.html" data-i18n="footer.changelog">Changelog</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#light" data-i18n="nav.light">Lightweight</a>
+        <a href="#download" data-i18n="nav.get">Get ShadeBar</a>
+        <a href="#faq" data-i18n="nav.faq">Questions</a>
+        <a href="#donate" data-i18n="nav.donate">Donate</a>
+        <a href="#contact" data-i18n="footer.contact">Contact</a>
+      </nav>
+      <p class="footer-note" data-i18n="footer.note">ShadeBar is not affiliated with Microsoft.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/demo.js"></script>
+</body>
+</html>
