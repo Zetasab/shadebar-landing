@@ -1,11 +1,27 @@
 {
-  "version": "1.0.0",
-  "released": "2026-11-27",
-  "changelog": "https://shadebar.app/changelog#v1.0.0",
+  "version": "1.1.0",
+  "released": "2026-12-11",
+  "changelog": "https://shadebar.app/changelog#v1.1.0",
   "store": "https://apps.microsoft.com/detail/9NKSG8WZF7Q5",
   "download": "",
   "notes": {
-    "en": "First stable version, now available on the Microsoft Store.",
-    "es": "Primera versión estable, ya disponible en la Microsoft Store."
+    "en": "Teams notifications, a new Tips section, hide repetitive notifications and fixes for the island and starting with Windows.",
+    "es": "Notificaciones de Teams, nueva sección de consejos, ocultar notificaciones repetitivas y arreglos en la isla y al arrancar con Windows."
+  },
+  "highlights": {
+    "en": [
+      "Microsoft Teams notifications now reach ShadeBar, with the sender and the message (experimental). You can also hide Teams' own pop-up.",
+      "\"Don't show again\" button to hide repetitive notifications, such as low battery, with a list to bring them back.",
+      "Option to turn off pop-up alerts on the island. Notifications still reach the panel, and urgent ones still alert you.",
+      "The island no longer ends up behind other always-on-top apps.",
+      "When starting with Windows, the island and the tray icon now appear without having to click anything."
+    ],
+    "es": [
+      "Las notificaciones de Microsoft Teams ya llegan a ShadeBar, con el remitente y el mensaje (experimental). También puedes ocultar el aviso propio de Teams.",
+      "Botón \"No mostrar más\" para ocultar notificaciones repetitivas, como la de batería baja, con una lista para recuperarlas.",
+      "Opción para quitar los avisos emergentes de la isla. Las notificaciones siguen llegando al panel y las urgentes siguen avisando.",
+      "La isla ya no se queda debajo de otras apps que están siempre encima.",
+      "Al arrancar con Windows, la isla y el icono de la bandeja aparecen sin tener que pulsar nada."
+    ]
   }
 }
